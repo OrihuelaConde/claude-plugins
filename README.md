@@ -24,6 +24,7 @@ Replace `PLUGIN` with a name from the [plugin list](#plugins).
 | --- | --- |
 | [cozy-clawd](https://github.com/OrihuelaConde/cozy-clawd) | An unofficial fan mod: a cozy pixel-art band above the prompt where Clawd acts out what Claude is doing, beside a scene of session meters. |
 | [local-whisper](https://github.com/OrihuelaConde/local-whisper-mcp) | Skill for the Local Whisper MCP server, which transcribes audio and video with Whisper on your computer. Install the server from its [latest release](https://github.com/OrihuelaConde/local-whisper-mcp/releases/latest). |
+| [gemini-sidekick](https://github.com/OrihuelaConde/gemini-sidekick) | Lets Claude delegate tasks to Google Gemini through the official Antigravity CLI. The plugin includes the MCP server for your system and two skills. Requires the Antigravity CLI. |
 
 ## List a new plugin
 
@@ -52,6 +53,8 @@ When the plugin lives in a folder of its repository, use a `git-subdir` source i
 ```
 
 Replace `FOLDER` with the folder that holds the plugin's `.claude-plugin/plugin.json`. Claude Code then checks out only that folder.
+
+When the plugin is built into a branch of its repository, add the branch in `ref` to a `url` source, as the `gemini-sidekick` entry does with its `dist` branch.
 
 Then check the file and push:
 
